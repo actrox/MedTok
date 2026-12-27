@@ -1,5 +1,7 @@
 # MedTok
 
+[在线使用](https://actrox.github.io/MedTok/) · [下载 Android APK](https://github.com/actrox/MedTok/releases/latest) · [设计与开发说明](./MedTok-开发文档.md)
+
 > 把医学学习刷成条件反射：**刷图、判读、病例**，一屏一个。  
 > Next.js 静态导出 + PWA + 可选 Capacitor Android；无后端、无登录、无遥测；所有图片、卡片、病例与复习记录都留在本机。
 
@@ -208,3 +210,4 @@ medtok/
 - 主要依赖：Next.js、React、Dexie、ts-fsrs、Zod、JSZip、react-markdown、remark-gfm、rehype-sanitize、Capacitor。
 
 > **医学安全声明**：MedTok 仅供医学教育，不用于诊断、治疗或患者个体化决策；不能替代临床带教与指南。参考范围因实验室而异，请以所在机构为准。示例内容尚未完成临床老师签字。
+
