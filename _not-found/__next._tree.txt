@@ -1,4 +1,4 @@
 :HL["/MedTok/_next/static/chunks/1ew8n3vs0sdit.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"qQNl37vm4SOJ00m6xW7no","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"6SFXeg_7MhUfXNFJRLBYQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
