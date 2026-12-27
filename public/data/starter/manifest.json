@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "license": "CC BY 4.0",
+  "attribution": "MedTok 原创示意图",
+  "note": "Original schematic diagrams created for MedTok starter content. Not for clinical use; awaiting medical review.",
+  "images": [
+    {
+      "id": "starter-neuron",
+      "file": "neuron.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 850,
+      "title": "神经元结构",
+      "prompt": "说出被遮住的结构标签",
+      "tags": [
+        "神经解剖",
+        "组织学",
+        "基础"
+      ],
+      "difficulty": 1,
+      "license": "CC BY 4.0",
+      "attribution": "MedTok 原创示意图",
+      "masks": [
+        {
+          "id": "neuron-node",
+          "shape": "rect",
+          "x": 0.545,
+          "y": 0.2024,
+          "w": 0.1183,
+          "h": 0.0776,
+          "label": "郎飞结"
+        },
+        {
+          "id": "neuron-soma",
+          "shape": "ellipse",
+          "x": 0.1075,
+          "y": 0.4506,
+          "w": 0.11,
+          "h": 0.0988,
+          "label": "胞体"
+        },
+        {
+          "id": "neuron-nucleus",
+          "shape": "rect",
+          "x": 0.1617,
+          "y": 0.7553,
+          "w": 0.1183,
+          "h": 0.0776,
+          "label": "细胞核"
+        },
+        {
+          "id": "neuron-axon",
+          "shape": "rect",
+          "x": 0.4525,
+          "y": 0.8082,
+          "w": 0.095,
+          "h": 0.0776,
+          "label": "轴突"
+        },
+        {
+          "id": "neuron-myelin",
+          "shape": "rect",
+          "x": 0.6608,
+          "y": 0.8376,
+          "w": 0.095,
+          "h": 0.0776,
+          "label": "髓鞘"
+        }
+      ]
+    },
+    {
+      "id": "starter-heart",
+      "file": "heart.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 900,
+      "title": "心脏腔室与大血管",
+      "prompt": "说出被遮住的腔室或大血管标签",
+      "tags": [
+        "心血管",
+        "解剖",
+        "基础"
+      ],
+      "difficulty": 1,
+      "license": "CC BY 4.0",
+      "attribution": "MedTok 原创示意图",
+      "masks": [
+        {
+          "id": "heart-aorta",
+          "shape": "rect",
+          "x": 0.6908,
+          "y": 0.1522,
+          "w": 0.1183,
+          "h": 0.0733,
+          "label": "主动脉"
+        },
+        {
+          "id": "heart-ra",
+          "shape": "rect",
+          "x": 0.095,
+          "y": 0.4189,
+          "w": 0.1183,
+          "h": 0.0733,
+          "label": "右心房"
+        },
+        {
+          "id": "heart-lv",
+          "shape": "rect",
+          "x": 0.7867,
+          "y": 0.6522,
+          "w": 0.1183,
+          "h": 0.0733,
+          "label": "左心室"
+        }
+      ]
+    },
+    {
+      "id": "starter-long-bone",
+      "file": "long-bone.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 850,
+      "title": "长骨的结构",
+      "prompt": "说出被遮住的结构标签",
+      "tags": [
+        "骨学",
+        "解剖",
+        "运动系统"
+      ],
+      "difficulty": 2,
+      "license": "CC BY 4.0",
+      "attribution": "MedTok 原创示意图",
+      "masks": [
+        {
+          "id": "bone-epiphysis",
+          "shape": "rect",
+          "x": 0.1275,
+          "y": 0.1847,
+          "w": 0.095,
+          "h": 0.0776,
+          "label": "骨骺"
+        },
+        {
+          "id": "bone-spongy",
+          "shape": "rect",
+          "x": 0.1242,
+          "y": 0.3494,
+          "w": 0.1183,
+          "h": 0.0776,
+          "label": "骨松质"
+        },
+        {
+          "id": "bone-compact",
+          "shape": "rect",
+          "x": 0.1242,
+          "y": 0.5141,
+          "w": 0.1183,
+          "h": 0.0776,
+          "label": "骨密质"
+        },
+        {
+          "id": "bone-marrow",
+          "shape": "rect",
+          "x": 0.1325,
+          "y": 0.6788,
+          "w": 0.1183,
+          "h": 0.0776,
+          "label": "骨髓腔"
+        }
+      ]
+    }
+  ]
+}

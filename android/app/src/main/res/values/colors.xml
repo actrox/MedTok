@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6FE3C4</color>
+    <color name="colorPrimaryDark">#05060A</color>
+    <color name="colorAccent">#FFBF5B</color>
+    <color name="medtokBackground">#05060A</color>
+</resources>
