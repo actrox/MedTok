@@ -134,8 +134,7 @@ export async function importCasePack(
         casesAdded,
         casesSkipped,
         reviewItemsAdded,
-        unreviewedCases: pack.cases.filter((caseDef) => !caseDef.reviewedBy)
-          .length,
+        unreviewedCases: casesAdded, // 外部声明不能证明审核人身份，重复跳过的病例不计入,
       };
     },
   );

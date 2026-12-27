@@ -102,7 +102,7 @@ describe("importCasePack", () => {
       casesAdded: 1,
       casesSkipped: 0,
       reviewItemsAdded: 1,
-      unreviewedCases: 0,
+      unreviewedCases: 1,
     });
     const cases = await db.cases.toArray();
     expect(cases).toHaveLength(1);

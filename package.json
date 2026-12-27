@@ -1,6 +1,6 @@
 {
   "name": "medtok",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "像刷短视频一样刷医学：图片遮挡、ABG 判读、临床病例。纯静态、本地优先、无后端。",
   "scripts": {

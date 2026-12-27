@@ -2,6 +2,16 @@
 
 [在线使用](https://actrox.github.io/MedTok/) · [下载 Android APK](https://github.com/actrox/MedTok/releases/latest) · [设计与开发说明](./MedTok-开发文档.md)
 
+## 0.1.1 更新
+
+病例包中的审核人作为作者声明保留。导入提示、病例封面、列表和播放器统一标明未核验，包括旧版已导入的数据。仅供医学学习。
+
+[下载 MedTok-0.1.1.apk](https://github.com/actrox/MedTok/releases/download/v0.1.1/MedTok-0.1.1.apk) · [历史版本](https://github.com/actrox/MedTok/releases)
+
+本次 APK 使用上一版的原生容器、当前网页构建产物和原发布证书。安装前可在 Release 核对 SHA-256。仓库不包含签名材料。自行构建时可用环境变量 `TOK_SIGNING_PROPERTIES` 指向源码目录之外的签名配置，密钥库路径相对于配置文件。
+
+
+
 > 把医学学习刷成条件反射：**刷图、判读、病例**，一屏一个。  
 > Next.js 静态导出 + PWA + 可选 Capacitor Android；无后端、无登录、无遥测；所有图片、卡片、病例与复习记录都留在本机。
 
@@ -12,11 +22,11 @@ MedTok 是 [`./MedTok-开发文档.md`](./MedTok-开发文档.md) 的 v0.1 MVP �
 
 ## 当前状态
 
-- 版本 `0.1.0`（Android versionCode 1）
+- 版本 `0.1.1`（Android versionCode 2）
 - 单元测试：**98** 个通过（Vitest）
 - E2E：**10** 个通过（Playwright，桌面 + 移动；无外部网络请求断言）
 - 静态构建：`npm run build` 输出 `out/`，并生成带预缓存的 `out/sw.js`
-- Android：`MedTok-0.1.0.apk` 已打包，使用与 GitTok 相同的发布签名（keystore 别名 `liar`）
+- Android：`MedTok-0.1.1.apk` 已打包，使用与 GitTok 相同的发布签名（keystore 别名 `liar`）
   - 签名证书：`CN=liar`，SHA-256 `BD:D1:4D:60:FB:5B:6C:E6:20:FC:F1:0C:9C:09:BE:2D:FF:E6:2E:4F:97:CA:39:41:33:1B:0A:47:75:34:A2:1E`
   - 包名 `com.medtok.app`，minSdk 26，targetSdk 37
 
@@ -44,7 +54,7 @@ MedTok 是 [`./MedTok-开发文档.md`](./MedTok-开发文档.md) 的 v0.1 MVP �
 - `info` / `decision` / `ending` 节点、选项分值、目标归因、反馈、路径回顾、评分与自评；病例结束时才写入 FSRS。
 - 全屏病例播放器支持逐步保存、退出后刷新恢复、放弃会话；同一病例的多个 `in_progress` 会话会被安全处理。
 - 病例包（JSON）导入：结构 + 图结构校验（重复 id、缺失跳转、循环、不可达、缺 ending、`maxScore` 小于可达最高分等）；任何坏病例都不写入。
-- 包级审核人可继承给未单独标注的病例；未审核内容有明确标记。
+- 包级审核人只作为文件声明继承，所有导入病例均未核验。
 - 病例内容为虚构教学材料，不来自真实患者；不提供具体药物与剂量。
 
 ### 统一调度与数据
@@ -148,8 +158,8 @@ npm run android:apk    # 上述同步后构建 release APK
 android/app/build/outputs/apk/release/app-release.apk
 ```
 
-本次交付副本：`MedTok-0.1.0.apk`（体积约 4.8 MB）  
-SHA-256：`844de2dd657974e4af0c0fe1aca80412f12771d2b59a709b5f6687348549a7bf`（也会随附 `.sha256` 文件）
+本次交付副本：`MedTok-0.1.1.apk`  
+SHA-256：`65fed66609d63606c497e3044fc8902e1759e966020f3ebcfe05c7d316200ce5`（也会随附 `.sha256` 文件）
 
 签名：
 - `android/keystore.properties` 指向 `android/keystore/medtok-release.keystore`，别名 `liar`，与 GitTok 使用同一把发布签名密钥（同一证书）。

@@ -85,7 +85,7 @@ export function CasePlayer({
   const progress = Math.min(1, session.path.length / Math.max(1, totalSteps));
   const reviewed = Boolean(caseDef.reviewedBy);
   const reviewLabel = reviewed
-    ? `已审核${caseDef.reviewedBy ? ` · ${caseDef.reviewedBy}` : ""}${
+    ? `未核验 · 文件声明审核人${caseDef.reviewedBy ? ` · ${caseDef.reviewedBy}` : ""}${
         caseDef.reviewedAt ? ` · ${caseDef.reviewedAt}` : ""
       }`
     : caseDef.source === "starter"

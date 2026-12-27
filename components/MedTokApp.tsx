@@ -1107,7 +1107,7 @@ export function MedTokApp() {
           ? `；${result.casesSkipped} 个已存在，已跳过`
           : "";
         const unreviewedText = result.unreviewedCases
-          ? `；其中 ${result.unreviewedCases} 个未审核，请谨慎使用`
+          ? `；新增病例均未核验，文件中的审核人仅为作者声明`
           : "";
         showToast(
           `病例包已导入：新增 ${result.casesAdded} 个病例${skippedText}${unreviewedText}。`,

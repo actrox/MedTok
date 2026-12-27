@@ -463,7 +463,7 @@ export function SettingsSheet({
           <ul className="settings-list">
             <li>示例示意图为 MedTok 原创，采用 CC BY 4.0 许可；每张图的来源与许可显示在卡片上。</li>
             <li>ABG 公式采用教材常用公式；参考范围因实验室而异，正式使用前需由临床老师审核。</li>
-            <li>病例为虚构教学病例，不来自真实患者；病例包中的审核状态由作者/审核人提供。</li>
+            <li>病例为虚构教学病例，不来自真实患者；病例包的审核人仅为文件声明，应用未验证其身份或医学内容。</li>
             <li>图片限制：PNG/JPEG/WebP，≤10 MB，不允许 SVG；导入时重新编码以去除 EXIF/GPS。</li>
             <li>本应用没有账号、遥测、分析 SDK 或云端同步。</li>
           </ul>

@@ -580,12 +580,10 @@ export function LibrarySheet({
                             {caseDef.version}
                           </span>
                           <span
-                            className={`review-badge${
-                              caseDef.reviewedBy ? " is-reviewed" : ""
-                            }`}
+                            className="review-badge"
                           >
                             {caseDef.reviewedBy
-                              ? "已审核"
+                              ? "作者声明 · 未核验"
                               : caseDef.source === "starter"
                                 ? "示例 · 待审核"
                                 : "未审核"}

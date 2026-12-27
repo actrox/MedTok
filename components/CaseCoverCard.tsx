@@ -31,7 +31,7 @@ export interface CaseCoverCardProps {
 }
 
 function reviewLabel(caseDef: CaseDef): string {
-  if (caseDef.reviewedBy) return "已审核";
+  if (caseDef.reviewedBy) return "作者声明 · 未核验";
   if (caseDef.source === "starter") return "示例";
   return "未审核";
 }
@@ -47,7 +47,6 @@ export function CaseCoverCard({
   onFlag,
   onPause,
 }: CaseCoverCardProps) {
-  const reviewed = Boolean(caseDef.reviewedBy);
   const totalSteps = longestPathSteps(caseDef);
   const progress = inProgress
     ? Math.min(1, inProgress.path.length / Math.max(1, totalSteps))
@@ -66,7 +65,7 @@ export function CaseCoverCard({
           <span className="source-pill is-case">{CASE_SOURCE_LABELS[caseDef.source]}</span>
           <span className="tag-chip">{caseDef.specialty}</span>
           <span
-            className={`review-badge${reviewed ? " is-reviewed" : ""}`}
+            className="review-badge"
           >
             {reviewLabel(caseDef)}
           </span>

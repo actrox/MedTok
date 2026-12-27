@@ -5,7 +5,7 @@ import { z } from "zod";
 /* ------------------------------------------------------------------ */
 
 export const APP_NAME = "MedTok";
-export const APP_VERSION = "0.1.0";
+export const APP_VERSION = "0.1.1";
 export const DATABASE_NAME = "medtok";
 export const BACKUP_SCHEMA_VERSION = 1;
 export const CASE_PACK_SCHEMA_VERSION = 1;
